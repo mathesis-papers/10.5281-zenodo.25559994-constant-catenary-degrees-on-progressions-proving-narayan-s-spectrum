@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:narayan-catenary-spectrum-membership:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8ef5e9637e46ee5f795a07ac4da66d69d9b54f48",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8ef5e9637e46ee5f795a07ac4da66d69d9b54f48/D5/S3/Arith/Additive/NarayanCatenarySpectrumMembership.lean"
+      },
+      "lineage": "collected:narayan-catenary-spectrum-membership:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "narayan-catenary-spectrum-membership",
+      "scope": "in_scope",
+      "statement": "Let $S=\\langle a,ah+d,\\ldots,ah+kd\\rangle$ for positive integers\n$a,h,d,k$ with $\\gcd(a,d)=1$, $1<k<a$, $h>1$. For an integer\n$0\\le r\\le\\lfloor(a-2)/(k-1)\\rfloor$, put\n\\[\n q=\\left\\lceil\\frac{a+r}{k}\\right\\rceil,\\quad s=a+r-k(q-1),\\quad\n \\varepsilon=\\begin{cases}1&r>0\\text{ and }s=1,\\\\0&\\text{otherwise},\\end{cases}\n\\]\n\\[\n n_r=ahq+d(a+r),\\qquad D_r=r+h(q-r)+d-\\varepsilon .\n\\]\nEvery $n_r+ma$ with $m\\in\\mathbb N_0$ belongs to $S$ and has catenary\ndegree $D_r$. Every $n\\in S$ with $n\\equiv dr\\pmod a$ and $n<n_r$\nhas degree at most $h+1<D_r$. At $n_r$ the factorization graph at threshold\n$D_r-1$ has exactly two components, distinguished by whether the sum of the\nindices of the atoms $ah+id$, counted with multiplicity, is $r$ or $a+r$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Constant catenary degrees on progressions proving Narayan's spectrum conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "narayan-catenary-spectrum-membership"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:narayan-catenary-spectrum-membership:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8ef5e9637e46ee5f795a07ac4da66d69d9b54f48",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8ef5e9637e46ee5f795a07ac4da66d69d9b54f48/D5/S3/Arith/Additive/NarayanCatenarySpectrumMembership.lean"
+      },
+      "lineage": "collected:narayan-catenary-spectrum-membership:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "narayan-catenary-spectrum-membership",
+      "scope": "in_scope",
+      "statement": "For positive integers $a,h,d,k$ with $\\gcd(a,d)=1$, $1<k<a$, $h>1$,\nlet $t=\\lceil(a-k)/(k-1)\\rceil$. In $\\langle a,ah+d,\\ldots,ah+kd\\rangle$\nthe element $ah(t+1)+d(a+t)+ma$ has catenary degree $t+h+d$ for every\nnonnegative integer $m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Constant catenary degrees on progressions proving Narayan's spectrum conjecture",
+      "toolchain": null,
+      "version": 3,
+      "work": "narayan-catenary-spectrum-membership"
+    }
+  ]
+}
